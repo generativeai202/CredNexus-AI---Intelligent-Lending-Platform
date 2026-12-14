@@ -48,11 +48,15 @@ I used the Stitch designs as the reference when building the app in Emergent:
 - **States:** loading, empty, error, and not-found states on every screen.
 I checked the build against the screen specification, so every field, label, and control matches the design.
 
-## Landing page
+Web URL - https://lease-risk-hub.emergent.host/?utm_source=share
+
+
+## Landing page -
 
 ![CredNexus AI landing page](landing_page.png)
 
-## Demo video
+
+## Demo video -
 
 https://github.com/user-attachments/assets/c4b19bd0-5b9d-48c5-b936-8fbdab87110b
 
