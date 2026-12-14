@@ -47,6 +47,11 @@ I used the Stitch designs as the reference when building the app in Emergent:
 - **Approver Queue:** the three decision options, with comments required for Reject and Send back.
 - **States:** loading, empty, error, and not-found states on every screen.
 
+Banking Console - CredNexus AI - Landing Page 
+![CredNexus AI landing page](landing_page.png)
+
+Demo Video 
+
 I checked the build against the screen specification, so every field, label, and control matches the design.
 
 ## 3. Integration with Notion
