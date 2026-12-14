@@ -46,13 +46,16 @@ I used the Stitch designs as the reference when building the app in Emergent:
 - **Officer Case Detail:** system-generated values are shown read-only and visually separated from officer inputs. Officers can edit confirmed cause, notes, proposed priority (with a required reason), and drafts.
 - **Approver Queue:** the three decision options, with comments required for Reject and Send back.
 - **States:** loading, empty, error, and not-found states on every screen.
+I checked the build against the screen specification, so every field, label, and control matches the design.
 
-Banking Console - CredNexus AI - Landing Page 
+## Landing page
+
 ![CredNexus AI landing page](landing_page.png)
 
-Demo Video 
+## Demo video
 
-I checked the build against the screen specification, so every field, label, and control matches the design.
+https://github.com/user-attachments/assets/c4b19bd0-5b9d-48c5-b936-8fbdab87110b
+
 
 ## 3. Integration with Notion
 
